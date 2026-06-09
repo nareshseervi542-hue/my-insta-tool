@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insta Downloader</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 20px;">
+    <h2>Instagram Downloader</h2>
+    <input type="text" id="url" placeholder="Paste link here" style="width: 80%; padding: 10px;">
+    <br><br>
+    <button onclick="go()" style="padding: 10px 20px; cursor: pointer;">Download</button>
+    <div id="res" style="margin-top: 20px;"></div>
+
+    <script>
+        function go() {
+            let url = document.getElementById("url").value;
+            if(url) {
+                let link = "https://snapsave.app/search?url=" + encodeURIComponent(url);
+                document.getElementById("res").innerHTML = `<a href="${link}" target="_blank">वीडियो डाउनलोड करने के लिए यहाँ क्लिक करें</a>`;
+            }
+        }
+    </script>
+</body>
+</html>
